@@ -1,0 +1,113 @@
+{
+  "ODI": {
+    "1": {
+      "Avg_min": 32.52,
+      "SR_min": 82.08,
+      "X4s_min": 0,
+      "X6s_min": 0,
+      "Runs_min": 41
+    },
+    "3": {
+      "Avg_min": 36.79,
+      "SR_min": 73.86,
+      "X4s_min": 0,
+      "X6s_min": 0,
+      "Runs_min": 39
+    },
+    "4": {
+      "Avg_min": 37.22,
+      "SR_min": 80.71,
+      "X4s_min": 0,
+      "X6s_min": 0,
+      "Runs_min": 40
+    },
+    "5": {
+      "Avg_min": 31.53,
+      "SR_min": 94.58,
+      "X4s_min": 0,
+      "X6s_min": 0,
+      "Runs_min": 34
+    },
+    "6": {
+      "Avg_min": 29.450000000000003,
+      "SR_min": 84.15,
+      "X4s_min": 0,
+      "X6s_min": 0,
+      "Runs_min": 29
+    }
+  },
+  "Test": {
+    "1": {
+      "Avg_min": 33.61,
+      "SR_min": 52.13,
+      "X4s_min": 0,
+      "X6s_min": 0,
+      "Runs_min": 42
+    },
+    "3": {
+      "Avg_min": 41.54,
+      "SR_min": 41.47,
+      "X4s_min": 0,
+      "X6s_min": 0,
+      "Runs_min": 46
+    },
+    "4": {
+      "Avg_min": 39.92,
+      "SR_min": 44.32,
+      "X4s_min": 0,
+      "X6s_min": 0,
+      "Runs_min": 46
+    },
+    "5": {
+      "Avg_min": 39.15,
+      "SR_min": 53.85,
+      "X4s_min": 0,
+      "X6s_min": 0,
+      "Runs_min": 43
+    },
+    "6": {
+      "Avg_min": 27.97,
+      "SR_min": 45.93,
+      "X4s_min": 0,
+      "X6s_min": 0,
+      "Runs_min": 34
+    }
+  },
+  "T20": {
+    "1": {
+      "Avg_min": 23.42,
+      "SR_min": 123.49000000000001,
+      "X4s_min": 0,
+      "X6s_min": 0,
+      "Runs_min": 28
+    },
+    "3": {
+      "Avg_min": 26.67,
+      "SR_min": 118.63999999999999,
+      "X4s_min": 0,
+      "X6s_min": 0,
+      "Runs_min": 30
+    },
+    "4": {
+      "Avg_min": 21.44,
+      "SR_min": 130.97,
+      "X4s_min": 0,
+      "X6s_min": 0,
+      "Runs_min": 25
+    },
+    "5": {
+      "Avg_min": 19.34,
+      "SR_min": 126.72,
+      "X4s_min": 0,
+      "X6s_min": 0,
+      "Runs_min": 21
+    },
+    "6": {
+      "Avg_min": 19.3,
+      "SR_min": 129.09,
+      "X4s_min": 0,
+      "X6s_min": 0,
+      "Runs_min": 18
+    }
+  }
+}
